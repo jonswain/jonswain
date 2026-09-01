@@ -26,6 +26,6 @@ hands-on synthetic research experience.
 
 ### Elsewhere
 
-- LinkedIn — [linkedin.com/in/jonathanswain](https://www.linkedin.com/in/jonathanswain)
+- LinkedIn — [linkedin.com/in/jonathan-swain](https://www.linkedin.com/in/jonathan-swain)
 - ORCID — [0000-0003-4457-1481](https://orcid.org/0000-0003-4457-1481)
 - Consulting — [cambridgecheminformatics.com](https://cambridgecheminformatics.com)
