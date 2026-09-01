@@ -12,8 +12,8 @@ hands-on synthetic research experience.
 
 - **Research Software Engineer at [OpenADMET](https://github.com/OpenADMET)**
   (Open Molecular Software Foundation) — building the blind-challenge
-  infrastructure behind the [PXR](https://github.com/OpenADMET/pxr-challenge) and
-  [CYP](https://github.com/OpenADMET/cyp-challenge) challenges (4,000+ submissions
+  infrastructure behind the [PXR](https://huggingface.co/spaces/openadmet/pxr-challenge) and
+  [CYP](https://huggingface.co/spaces/openadmet/cyp-challenge) challenges (4,000+ submissions
   from 400+ participants), now open-sourced and adopted by other groups.
 
 ### Writing & talks
