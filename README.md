@@ -14,7 +14,9 @@ hands-on synthetic research experience.
   (Open Molecular Software Foundation) — building the blind-challenge
   infrastructure behind the [PXR](https://huggingface.co/spaces/openadmet/pxr-challenge) and
   [CYP](https://huggingface.co/spaces/openadmet/cyp-challenge) challenges (4,000+ submissions
-  from 400+ participants), now open-sourced and adopted by other groups.
+  from 400+ participants), now open-sourced and adopted by other groups for the
+  [Alchemistry 2027](https://huggingface.co/spaces/openadmet/alchemistry-2027-challenge) and
+  [OpenBind](https://huggingface.co/spaces/openadmet/openbind-blind-challenge-1) challenges.
 
 ### Writing & talks
 
