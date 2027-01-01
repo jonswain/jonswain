@@ -12,9 +12,10 @@ hands-on synthetic research experience.
 
 - **Research Software Engineer at [OpenADMET](https://github.com/OpenADMET)**
   (Open Molecular Software Foundation) — building the blind-challenge
-  infrastructure behind the [PXR](https://huggingface.co/spaces/openadmet/pxr-challenge) and
-  [CYP](https://huggingface.co/spaces/openadmet/cyp-challenge) challenges (4,000+ submissions
-  from 400+ participants), now open-sourced and adopted by other groups for the
+  infrastructure behind the [PXR](https://huggingface.co/spaces/openadmet/pxr-challenge),
+  [CYP](https://huggingface.co/spaces/openadmet/cyp-challenge) and
+  [Phare Bio](https://huggingface.co/spaces/openadmet/phare-challenge) challenges (11,500+ submissions
+  from hundreds of participants), now open-sourced and adopted by other groups for the
   [Alchemistry 2027](https://huggingface.co/spaces/openadmet/alchemistry-2027-challenge) and
   [OpenBind](https://huggingface.co/spaces/openadmet/openbind-blind-challenge-1) challenges.
 
@@ -25,6 +26,13 @@ hands-on synthetic research experience.
 - Contributor to the [OpenADMET blog](https://openadmet.ghost.io).
 - Invited talk: *"[DIY AI: Open-source AI for drug discovery](https://www.youtube.com/live/GM0GGudiSxs)"* — University of
   Auckland 2026 Gibbons Memorial Lecture series.
+- Preprints (co-author, ChemRxiv 2026):
+  *[Assessing the state of the art in ADMET prediction](https://doi.org/10.26434/chemrxiv.15009342/v3)*
+  and *[Operational insights from the front lines of OpenADMET](https://doi.org/10.26434/chemrxiv.15009105/v2)*.
+
+### Recognition
+
+- Finalist, Rising AI Star — 2026 Aotearoa AI Awards.
 
 ### Elsewhere
 
